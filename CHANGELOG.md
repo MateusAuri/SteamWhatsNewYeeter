@@ -6,6 +6,13 @@
   - leaving this memo here because I don't wanna make another release just for that
   - forgot to fix this again, uuugh
 
+## 202612161542
+- Now working with stable client v 1797451042, build date Dec 16 2026
+  - Hotfix for new css filename and class name
+   - `sp.css` became `chunk~5ad53110ba.css`
+   - `._17uEBe5Ri8TMsnfELvs8-N` became `.txLryFC2Jig-`
+- Thanks to @EvanRowls for the help!
+
 ## 202610141405
 - Now working with stable client v1791918634, build date Oct 13 2026
   - Hotfix for new css filename. `chunk~2dcc5aaf7.css` became `sp.css`.
