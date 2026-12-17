@@ -1,7 +1,7 @@
 $host.ui.RawUI.WindowTitle = "'What's New' Yeeter by MateusAuri"
-$lastupdated = 202610141405
-$targetfilename = "sp.css"
-$targetclassname = "_17uEBe5Ri8TMsnfELvs8-N"
+$lastupdated = 202612161542
+$targetfilename = "chunk~5ad53110ba.css"
+$targetclassname = ".txLryFC2Jig-"
 <#
 
                MateusAuri's
