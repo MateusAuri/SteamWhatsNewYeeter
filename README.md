@@ -2,7 +2,7 @@ MateusAuri's
 # Steam Library 'What's New' Yeeter script
 [CHANGELOG](https://github.com/MateusAuri/SteamWhatsNewYeeter/blob/main/CHANGELOG.md)
 
-UPDATED, working on stable client branch (as of v 1794536281, build date Nov 12 2026).
+UPDATED, working on stable client branch (as of v 1797451042, build date Dec 16 2026).
 
 ## What's this?
 - This batch/powershell script hides that annoying "What's New" shelf or section from your Steam Library (on Windows)
